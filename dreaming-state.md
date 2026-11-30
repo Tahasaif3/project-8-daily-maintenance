@@ -1,6 +1,6 @@
 # Dreaming Loop - State
 
-last_reviewed_entry_date: 2026-11-23
+last_reviewed_entry_date: 2026-11-30
 
 ## Proposals made
 
@@ -123,3 +123,50 @@ week) and contradict the paragraph below them that says to use REST.
 Action needed by a human, outside SKILL.md: PRs #3-#104 are all open.
 Merge this PR (or #97), then merge or close the digest PRs. Until then
 `main`'s spine stays at 2026-08-15 and every run re-reports `5528f97`.
+
+### 2026-11-30 review
+Reviewed the 4 daily-digest entries dated after 2026-11-23: 2026-11-27,
+11-28, 11-29, 11-30 (PRs #106-#109, all unmerged). No branch or entry
+exists for 2026-11-24, 11-25 or 11-26, so those runs either did not fire
+or stopped before pushing; there is nothing to read for them. `main`
+still ends at 2026-08-15. No PR since #2 has been merged, including the
+last two reviews (#97, #105). This branch is built on #105's branch, so
+merging this PR also lands #97 and #105.
+
+Repeated failures, all already fixed by unmerged #97/#105:
+
+1. **False claims about run history** (fixed in #105, step 4). 4 of 4
+   entries: 2026-11-27 "First run since 2026-08-15 (no entries in
+   between)", 11-28 "the first logged run since 2026-08-15, so there are
+   no entries for the 104 days in between", 11-29 "This is the first run
+   since 2026-08-15", 11-30 "This is the first entry since 2026-08-15".
+   Over 100 digest PRs were open each time.
+2. **Stale spine** (fixed in #97, step 1). 4 of 4 entries re-report
+   project-4-fix-loop `5528f97` as new and move `Last checked` to it on
+   their own branch only.
+3. **GraphQL `gh pr list`/`gh issue list` tried first** (fixed in #105,
+   step 2). 2026-11-27 and 11-28 both note the GraphQL 403 before using
+   REST.
+4. **Branch name drift** (fixed in #105, step 5). 11-28 and 11-29 used
+   `digest/<date>`; 11-27 and 11-30 used `claude/daily-digest-<date>`.
+5. **Entries still cite the deleted rate-limit rule** (rule removed in
+   #97). 11-28 "No 403 this time", 11-29 "no rate-limit errors", 11-30
+   "No 403 rate-limit this time".
+
+No new SKILL.md change proposed. Every pattern this week is one the
+pending PRs already address. The runs could not follow those fixes
+because they read `main`, and the fixes are not on `main` yet. Another
+rule would not help; merging would.
+
+Rule deletion: none proposed. One candidate was the step-2 "access not
+enabled -> attach with `add_repo`, retry once" paragraph, which no entry
+needed this week (0 of 4). It is not a real deletion: that 403 appeared
+in 15 entries between 2026-10-02 and 11-10 and blocked 8 runs, and one
+quiet week does not make the rule unneeded. The other rules were all
+used this week, or are #97/#105 fixes that have not had a chance to run
+yet.
+
+Action needed by a human, outside SKILL.md: merge this PR (it includes
+#97 and #105), then close #97 and #105 and merge or close digest PRs
+#3-#109. Until then every daily run re-reports `5528f97`, makes the same
+false "first run" claim, and opens another PR.
