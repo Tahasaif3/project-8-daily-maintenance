@@ -36,3 +36,21 @@ instead, not here - see that file for the full run history.
   ("restore bounds check") put it back. Net diff against `main` is now
   empty - no files changed. Not merged.
 - No issues.
+
+## 2026-12-04
+
+**project-4-fix-loop**
+- 1 new commit on `main`: "Update README.md" (5528f97, 2026-08-16) - removes
+  the trailing period on the "No PR opened for this branch" line. Cosmetic.
+- PR #1 head (c89bfee) is unchanged and not merged into `main`; its current
+  open/closed state could not be read (see caveat).
+
+**project-5-codify-body**
+- Nothing new. `main` still at 2654519.
+
+**project-6-doorbell-loop**
+- Nothing new. `main` still at 4d4a2a2; PR #1 head unchanged (3735e33), not
+  merged into `main`.
+
+Caveat: PR and issue state/activity were not checked - the GitHub API was not
+available for these repos in this run. Commit and ref data came from git.
