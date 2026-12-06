@@ -6,7 +6,7 @@
 - Tahasaif3/project-6-doorbell-loop
 
 ## Last checked
-project-4-fix-loop: 43bf5a5c030f7ace8b44cf080f1599bc97d467b3
+project-4-fix-loop: 5528f97caf0d15b2999c4f6684ee1ad9b8fd05d4
 project-5-codify-body: 2654519729696726701012663a9cb5ae7c49c62d
 project-6-doorbell-loop: 4d4a2a25712d185c911768c3025384575f44c822
 
@@ -43,3 +43,17 @@ First run for all three watched repos (each was `none`). Gathered full
 history: project-4-fix-loop had 2 commits and 1 open PR; project-5-codify-body
 had 9 commits and 0 PRs; project-6-doorbell-loop had 2 commits and 1 open PR.
 Full digest written to NOTES.md.
+
+### 2026-12-06
+Checked via `git clone`/`git ls-remote` only: this session had no GitHub
+API access to the watched repos (`gh api` / `gh pr list` returned 403 "not
+enabled for this session"; GraphQL is blocked), so PR/issue titles, state
+and issue lists could NOT be checked this run. Commits and PR head refs
+were verified from git directly.
+- project-4-fix-loop: 1 new commit on `main`, 5528f97 "Update README.md"
+  (2026-08-16) - removes a trailing period in the README. PR #1 head
+  (c89bfee) still not in `main`; its open/merged state unverified.
+- project-5-codify-body: no change (main still 2654519).
+- project-6-doorbell-loop: no change (main still 4d4a2a2; PR #1 head
+  3735e33 unchanged).
+Last checked for project-4 advanced to 5528f97. NOTES.md updated.

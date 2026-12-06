@@ -36,3 +36,22 @@ instead, not here - see that file for the full run history.
   ("restore bounds check") put it back. Net diff against `main` is now
   empty - no files changed. Not merged.
 - No issues.
+
+## 2026-12-06
+
+Note: gathered from git only (no GitHub API access this run), so PR/issue
+state and issue activity were not checked.
+
+**project-4-fix-loop**
+- 1 new commit on `main`: 5528f97 "Update README.md" - removes the trailing
+  period from the last line of the `fix/discount-boundaries-bad` note
+  (1 line changed in README.md).
+- PR #1 head ref (`fix/discount-boundaries`, c89bfee) is unchanged and not
+  in `main`; whether it is still open is unverified.
+
+**project-5-codify-body**
+- Nothing new; `main` is still 2654519.
+
+**project-6-doorbell-loop**
+- Nothing new; `main` is still 4d4a2a2. PR #1 branch
+  `bug/remove-bounds-check` head (3735e33) is unchanged.
