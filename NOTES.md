@@ -36,3 +36,22 @@ instead, not here - see that file for the full run history.
   ("restore bounds check") put it back. Net diff against `main` is now
   empty - no files changed. Not merged.
 - No issues.
+
+## 2026-12-07
+
+**project-4-fix-loop**
+- 1 new commit on `main`: "Update README.md" (5528f97, authored
+  2026-08-16). Single-line README change in the notes on the
+  `fix/discount-boundaries-bad` branch: removes the trailing period after
+  "No PR opened for this branch". Cosmetic only.
+- PR #1 ("Fix discount tier boundaries (off-by-one)") still open, 1 commit,
+  1 file changed, not merged. No issues.
+
+**project-5-codify-body**
+- Nothing new since last check (HEAD still 2654519). No PRs, no issues.
+
+**project-6-doorbell-loop**
+- Nothing new since last check (HEAD still 4d4a2a2). PR #1 "Simplify
+  next_in_line" still open, 2 commits, 0 files changed against `main`.
+  No issues.
+
