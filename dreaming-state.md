@@ -24,3 +24,21 @@ writing on unclean failure) was load-bearing across the reviewed
 period - including step 6's stop-without-writing path, which is the
 safety net for total gathering failure or a malformed spine and simply
 hasn't fired yet, not a rule that's unneeded.
+
+### 2026-12-07 review
+Reviewed progress.md for entries dated after 2026-08-15. There are none:
+the latest entry is still 2026-08-15, so no new runs have been logged
+since the previous review (no daily-digest runs recorded for roughly
+16 weeks). `last_reviewed_entry_date` is unchanged.
+
+Repeated failure found: none. The project-5-codify-body 403 pattern was
+already addressed by the 2026-08-15 retry rule; there is no new evidence
+on whether that retry works.
+
+Rule deletion: none proposed. With zero new entries, no rule can be shown
+unneeded, and deleting one on no evidence would be forcing a change.
+
+SKILL.md: no change.
+
+Observation for the owner: the absence of entries since 2026-08-15 may
+mean the daily-digest schedule stopped running. Worth checking.
