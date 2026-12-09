@@ -36,3 +36,25 @@ instead, not here - see that file for the full run history.
   ("restore bounds check") put it back. Net diff against `main` is now
   empty - no files changed. Not merged.
 - No issues.
+
+## 2026-12-09
+
+Partial check: commits and branches were verified from git. PR state
+and issues could not be read (the `gh` API was refused in this
+session), so nothing is claimed about them. Nothing was logged between
+2026-08-15 and today.
+
+**project-4-fix-loop**
+- 1 new commit on `main`: 5528f97 "Update README.md" (2026-08-16). The
+  diff changes one line in the README: the sentence about
+  `fix/discount-boundaries-bad` loses its trailing period.
+- Branches `fix/discount-boundaries` and `fix/discount-boundaries-bad`
+  and ref `refs/pull/1/*` still exist. PR #1 state not checked.
+
+**project-5-codify-body**
+- No new commits. `main` unchanged at 2654519.
+
+**project-6-doorbell-loop**
+- No new commits. `main` unchanged at 4d4a2a2.
+- Branch `bug/remove-bounds-check` and ref `refs/pull/1/*` still exist.
+  PR #1 state not checked.
