@@ -43,3 +43,20 @@ First run for all three watched repos (each was `none`). Gathered full
 history: project-4-fix-loop had 2 commits and 1 open PR; project-5-codify-body
 had 9 commits and 0 PRs; project-6-doorbell-loop had 2 commits and 1 open PR.
 Full digest written to NOTES.md.
+
+### 2026-12-14
+Run blocked - nothing written to NOTES.md, `Last checked` left unchanged.
+Cause: this session only has API access to project-8-daily-maintenance;
+`gh api` for project-4-fix-loop, project-5-codify-body and
+project-6-doorbell-loop returned 403 "GitHub access to this repository is
+not enabled for this session" (not a rate limit, so the retry rule does
+not apply). Git-only reads of the three public repos worked, so commits
+and branch/PR refs were observable, but PR open/merged state and issues
+could not be verified.
+What git showed (unverified against PR/issue data): project-4-fix-loop has
+one new commit on `main`, 5528f97 "Update README.md" (2026-08-16, one-line
+change dropping a trailing period); project-5-codify-body and
+project-6-doorbell-loop have no new commits on `main`. PR refs
+(project-4 #1, project-6 #1) still exist.
+To fix: attach the three repos to the scheduled task's environment with
+GitHub API access, then the next run will re-gather from the old SHAs.
