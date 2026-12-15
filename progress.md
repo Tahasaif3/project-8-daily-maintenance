@@ -43,3 +43,18 @@ First run for all three watched repos (each was `none`). Gathered full
 history: project-4-fix-loop had 2 commits and 1 open PR; project-5-codify-body
 had 9 commits and 0 PRs; project-6-doorbell-loop had 2 commits and 1 open PR.
 Full digest written to NOTES.md.
+
+### 2026-12-15
+Run blocked partway; nothing written to NOTES.md and `Last checked` left
+unchanged. Commit history for all three repos was gathered via read-only
+`git clone` (anonymous): project-5-codify-body and project-6-doorbell-loop
+heads match `Last checked` (no new commits); project-4-fix-loop has one new
+commit on `main`, 5528f97 "Update README.md" (2026-08-16, one-line README
+change: dropped the trailing period after "No PR opened for this branch").
+Could NOT gather PR/issue activity: `gh api` returned 403 "GitHub access to
+this repository is not enabled for this session" for all three watched repos
+(not a rate limit - the session only has this repo attached; reading PRs/issues
+needs the watched repos attached with push access). Per the skill, an
+incomplete gather means stop rather than guess, so the digest was not
+written. Fix: add the three watched repos to the routine's environment/sources,
+then the next run will pick up from the unchanged `Last checked` values.
