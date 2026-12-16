@@ -6,7 +6,7 @@
 - Tahasaif3/project-6-doorbell-loop
 
 ## Last checked
-project-4-fix-loop: 43bf5a5c030f7ace8b44cf080f1599bc97d467b3
+project-4-fix-loop: 5528f97caf0d15b2999c4f6684ee1ad9b8fd05d4
 project-5-codify-body: 2654519729696726701012663a9cb5ae7c49c62d
 project-6-doorbell-loop: 4d4a2a25712d185c911768c3025384575f44c822
 
@@ -43,3 +43,14 @@ First run for all three watched repos (each was `none`). Gathered full
 history: project-4-fix-loop had 2 commits and 1 open PR; project-5-codify-body
 had 9 commits and 0 PRs; project-6-doorbell-loop had 2 commits and 1 open PR.
 Full digest written to NOTES.md.
+
+### 2026-12-16
+Checked all three repos via `git clone`/`ls-remote` (anonymous read; the
+`gh api` route was unavailable because the session had no GitHub API access
+to the watched repos, so issue lists and PR open/closed state could not be
+queried directly). project-4-fix-loop: 1 new commit on `main`, 5528f97
+"Update README.md" (2026-08-16, one-character edit dropping a trailing
+period). PR #1 head (c89bfee) unchanged and still not in `main`.
+project-5-codify-body: no change (main still 2654519). project-6-doorbell-loop:
+no change (main still 4d4a2a2; PR #1 head still 3735e33). Digest added to
+NOTES.md. `Last checked` for project-4 advanced to 5528f97.
