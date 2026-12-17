@@ -43,3 +43,17 @@ First run for all three watched repos (each was `none`). Gathered full
 history: project-4-fix-loop had 2 commits and 1 open PR; project-5-codify-body
 had 9 commits and 0 PRs; project-6-doorbell-loop had 2 commits and 1 open PR.
 Full digest written to NOTES.md.
+
+### 2026-12-17
+Run blocked, digest NOT written; NOTES.md and `Last checked` left untouched
+(skill step 6). Cause: this session only had read-only git access to the three
+watched repos (anonymous clone), so `gh api` for PRs and issues returned
+HTTP 403 "GitHub access to this repository is not enabled for this session"
+on all three. Commit history was gatherable via `git log`, but PR/issue state
+could not be verified, so the digest could not be checked against complete raw
+data. Not a rate-limit error; the skill's 403 retry rule does not apply.
+Observed via git only (unverified against PR/issue data): project-4-fix-loop
+has one new commit since last check, 5528f97 "Update README.md" (2026-08-16,
+one-line change dropping a trailing period in README.md). project-5-codify-body
+(2654519) and project-6-doorbell-loop (4d4a2a2) have no new commits.
+Fix: run the routine with push-level GitHub access to the three watched repos.
