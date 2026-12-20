@@ -6,7 +6,7 @@
 - Tahasaif3/project-6-doorbell-loop
 
 ## Last checked
-project-4-fix-loop: 43bf5a5c030f7ace8b44cf080f1599bc97d467b3
+project-4-fix-loop: 5528f97caf0d15b2999c4f6684ee1ad9b8fd05d4
 project-5-codify-body: 2654519729696726701012663a9cb5ae7c49c62d
 project-6-doorbell-loop: 4d4a2a25712d185c911768c3025384575f44c822
 
@@ -43,3 +43,17 @@ First run for all three watched repos (each was `none`). Gathered full
 history: project-4-fix-loop had 2 commits and 1 open PR; project-5-codify-body
 had 9 commits and 0 PRs; project-6-doorbell-loop had 2 commits and 1 open PR.
 Full digest written to NOTES.md.
+
+### 2026-12-20
+project-4-fix-loop had one new commit on `main` (5528f97, 2026-08-16,
+"Update README.md": drops a trailing period on one README line). Its
+refs otherwise unchanged: branches `fix/discount-boundaries` and
+`fix/discount-boundaries-bad`, PR #1 still has a live `refs/pull/1/merge`
+ref (so still open). project-5-codify-body and project-6-doorbell-loop:
+`main` heads unchanged from Last checked, no new branches or PRs.
+Caveat: `gh pr list`/`gh issue list` failed (GraphQL blocked in this
+session) and the REST API was not enabled for the watched repos, so
+activity was gathered via `git ls-remote` and `git log` only. PR/issue
+titles, state and any issues could not be re-verified through the API.
+No rate-limit errors this run. Gap note: the last logged run was
+2026-08-15, so there is no log for 2026-08-16 through 2026-12-19.
