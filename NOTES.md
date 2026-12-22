@@ -36,3 +36,19 @@ instead, not here - see that file for the full run history.
   ("restore bounds check") put it back. Net diff against `main` is now
   empty - no files changed. Not merged.
 - No issues.
+
+## 2026-12-22
+
+**project-4-fix-loop**
+- 1 commit on `main` since the last merged checkpoint: `5528f97`
+  "Update README.md" (2026-08-16). Removes the trailing period from one
+  README line; no code changed. Already reported in unmerged PR #132.
+- PR #1 ("Fix discount tier boundaries (off-by-one)") is open, not updated
+  since 2026-08-14. No separate issues.
+
+**project-5-codify-body**
+- Nothing new. `main` at `2654519`. No PRs or issues.
+
+**project-6-doorbell-loop**
+- Nothing new. `main` at `4d4a2a2`. PR #1 ("Simplify next_in_line") is open,
+  not updated since 2026-08-14. No separate issues.
