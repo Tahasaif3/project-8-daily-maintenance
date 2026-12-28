@@ -1,6 +1,6 @@
 # Dreaming Loop - State
 
-last_reviewed_entry_date: 2026-11-30
+last_reviewed_entry_date: 2026-12-28
 
 ## Proposals made
 
@@ -170,3 +170,38 @@ Action needed by a human, outside SKILL.md: merge this PR (it includes
 #97 and #105), then close #97 and #105 and merge or close digest PRs
 #3-#109. Until then every daily run re-reports `5528f97`, makes the same
 false "first run" claim, and opens another PR.
+
+### 2026-12-28 review
+Reviewed the 27 daily-digest entries dated 2026-12-01 through 2026-12-28
+(none found for 2026-12-10), read from unmerged branches (PRs #111-#140).
+The 12-07, 12-14 and 12-21 reviews (#118, #125, #133) read only `main`,
+so they saw none of these. `main` still ends at 2026-08-15. Built on
+#110's branch (which includes #97 and #105).
+
+New repeated failure: 8 entries (12-04, 12-06, 12-08, 12-09, 12-11,
+12-16, 12-18, 12-20) had no API access to PRs/issues, gathered with git
+only, and still wrote a digest or advanced `Last checked`, against step
+6. Four others with the same problem stopped correctly (12-14, 12-15,
+12-17, 12-19). Fix (daily-digest step 6): say that a git-only read is
+not a clean gather.
+
+Still repeating, already addressed by unmerged #97/#105:
+- Watched repos returned 403 "access not enabled": 18 of 27 (12-02,
+  12-04 to 12-09, 12-11 to 12-21). No entry from 12-22 on reports it.
+- Claims that no runs were logged since 2026-08-15: 12-02, 12-03,
+  12-04, 12-09, 12-11, 12-12, 12-18, 12-20.
+- Stale spine: `5528f97` re-reported through 12-22, and re-recorded on
+  "quiet day" runs 12-23 to 12-26.
+
+Open issue, no rule change: 12-08, 12-15 and 12-19 say PR/issue reads
+need push-level attachment, so #97's "attach it read-only" may not be
+enough. A rule telling unattended runs to take push access is not
+proposed; the owner should add the three repos to the routine instead.
+
+Rule deletion: none beyond those already carried from #97 (rate-limit
+retry; no rate-limit 403 in these 27 entries) and #105 (`gh pr list` /
+`gh issue list`). Every other rule is still needed.
+
+Action needed by a human: merge this review (then close #97, #105,
+#110), and merge #140, which carries the current spine.
+

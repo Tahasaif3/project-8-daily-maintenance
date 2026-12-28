@@ -62,3 +62,5 @@ over many unattended runs, not a one-off demo.
    malformed) - stop without writing anything, and leave a note in
    `progress.md` under today's date saying exactly what blocked the run.
    Guessing and continuing is worse than an honest gap in the log.
+   A git-only read is not a clean gather: if PRs and issues can't be
+   read, do not write `NOTES.md` or advance `Last checked`.
